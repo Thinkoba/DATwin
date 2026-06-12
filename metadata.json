@@ -1,0 +1,6 @@
+{
+  "name": "DATwin System Simulator",
+  "description": "Dynamic Airworthiness Twin dashboard simulating aircraft health monitoring, flight envelope recalculation, and fleet federated learning across varying scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
